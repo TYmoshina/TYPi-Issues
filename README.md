@@ -5,7 +5,8 @@ For **TYPi Universe Engine**, **TYPi Technology** and the modpack **TYPi Space**
 
 ## How to report ／ 回報方式
 
-- **GitHub**: [fill in the form ／ 填寫表單](https://github.com/TYmoshina/TYPi-Issues/issues/new?template=problem.yml)
+- **No account needed ／ 不用帳號**: [short form ／ 簡單表單](https://docs.google.com/forms/d/e/1FAIpQLSfvwYKiUTp6_NA_mE8JCGWjWUBenNKBs-AOlIsvDzToxbsAuA/viewform)
+- **GitHub**: [form with pictures and files ／ 可附圖片和檔案的表單](https://github.com/TYmoshina/TYPi-Issues/issues/new?template=problem.yml)
 - **Discord**: [questions and chat ／ 詢問和聊天](https://discord.gg/GejFqBWgba)
 
 English or Chinese are both fine.

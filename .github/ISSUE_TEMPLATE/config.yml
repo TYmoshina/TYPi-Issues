@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Report without an account ／ 不用帳號回報
+    url: https://docs.google.com/forms/d/e/1FAIpQLSfvwYKiUTp6_NA_mE8JCGWjWUBenNKBs-AOlIsvDzToxbsAuA/viewform
+    about: Short form ／ 簡單表單
   - name: Discord
     url: https://discord.gg/GejFqBWgba
     about: Questions and chat ／ 詢問和聊天
