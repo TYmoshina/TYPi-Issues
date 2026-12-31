@@ -1,0 +1,23 @@
+# Posts every new report to the Discord forum. The address is kept in the secret DISCORD_WEBHOOK.
+name: Discord
+on:
+  issues:
+    types: [opened]
+permissions: {}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          WEBHOOK=$(printf %s "$WEBHOOK" | tr -d '[:space:]')
+          if [ -z "$WEBHOOK" ]; then echo "::warning::DISCORD_WEBHOOK is not set"; exit 0; fi
+          jq '.issue | {
+            thread_name: ("#\(.number) \(.title)")[0:95],
+            username: "TYPi reports",
+            content: ("<\(.html_url)>\n" + ((.body // "") | gsub("\r"; "") | gsub("\n{3,}"; "\n\n")))[0:1900],
+            allowed_mentions: {parse: []}
+          }' "$GITHUB_EVENT_PATH" > post.json
+          curl --silent --show-error --fail --retry 5 -H 'Content-Type: application/json' --data @post.json "$WEBHOOK?wait=true" -o /dev/null

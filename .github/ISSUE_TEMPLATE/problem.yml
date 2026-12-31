@@ -1,0 +1,55 @@
+name: Report a problem ／ 回報問題
+description: Crashes, errors, wrong behaviour ／ 當機、錯誤、不正常的行為
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Please remove anything private from logs and pictures.
+        這則回報是公開的，請先移除紀錄檔和圖片裡的私人資料。
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which one? ／ 哪一個？
+      options:
+        - TYPi Universe Engine
+        - TYPi Technology
+        - TYPi Space (modpack ／ 模組包)
+        - Not sure ／ 不確定
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions ／ 版本
+      description: Minecraft, NeoForge and the TYPi mods ／ Minecraft、NeoForge、TYPi 模組
+      placeholder: Minecraft 26.2, NeoForge 26.2.0.87, Universe Engine 1.8.0, Technology 0.6.1
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened? ／ 發生了什麼？
+      description: What you did, what you expected and what you got ／ 做了什麼、原本預期什麼、結果如何
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where? ／ 在哪裡發生？
+      options:
+        - Singleplayer ／ 單人
+        - Server ／ 伺服器
+        - Both ／ 兩者都會
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods ／ 其他模組
+      description: Does it also happen without them? ／ 拿掉其他模組後還會發生嗎？
+  - type: textarea
+    id: log
+    attributes:
+      label: Log and pictures ／ 紀錄檔和圖片
+      description: Drag `latest.log`, the crash report or pictures into this field ／ 把 `latest.log`、當機報告或圖片拖進來
