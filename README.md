@@ -6,6 +6,7 @@ For **TYPi Universe Engine**, **TYPi Technology** and the modpack **TYPi Space**
 ## How to report ／ 回報方式
 
 - **GitHub**: [fill in the form ／ 填寫表單](https://github.com/TYmoshina/TYPi-Issues/issues/new?template=problem.yml)
+- **Discord**: [questions and chat ／ 詢問和聊天](https://discord.gg/GejFqBWgba)
 
 English or Chinese are both fine.
 中文或英文都可以。
